@@ -24,9 +24,10 @@ I build and extend SAP Transportation Management (TM) on S/4HANA, from Fit-to-St
 | Area | Focus |
 | --- | --- |
 | **Functional** | Fit-to-Standard PI, SAP Best Practice demos, Fit/Gap analysis, TO-BE process design |
-| **Integration** | LE-TM (orders & execution results), EWM-TM TU-based integration via SOAMANAGER, RFC/OData interfaces |
+| **Integration** | Decentralized ERP-TM, LE-TM (orders & execution results), EWM-TM TU-based integration via SOAMANAGER, customs interfaces, RFC/OData |
 | **TM Objects** | Forwarding Order, Freight Order/Booking, Charge Management, Freight Settlement, Transportation Cockpit |
 | **Development** | BOPF enhancements, custom FPM UIBBs, POWL, CDS/AMDP, ALV reports, Adobe Forms (HBL, HAWB, manifests) |
+| **Data Migration** | SAP TM to non-SAP migration: data profiling, bulk extraction to AWS S3 (SigV4), target schema and SQL mapping |
 | **Enablement** | Workshops for business stakeholders, onboarding and mentoring TM developers |
 
 ## 🛠️ Tech stack
@@ -37,9 +38,13 @@ I build and extend SAP Transportation Management (TM) on S/4HANA, from Fit-to-St
 
 ### KPMG · IT Consultant (2025.05 – present)
 
+- **LG Electronics Logistics SingleX Platform Implementation & Global Roll-In** (2026.06 – present) · *SAP TM Consultant, Export Customs Design*
+  Designed the customs clearance scope of the export module (declaration request, cancellation and clearance result interfaces with the external customs system), set up decentralized ERP–standalone TM integration in SOAMANAGER, and built the sales order to freight unit interface.
+- **Hyundai Glovis SAP TM to Non-SAP Data Migration** (2025.11 – 2026.06) · *SAP TM Consultant, Data Migration*
+  Analyzed as-is TM processes and data for the to-be architects, migrated TM table data in bulk to AWS S3 with SigV4-signed requests, and designed target table structures and SQL mapping queries.
 - **KT Next ERP PI – TM** (2025.10 – 2025.11) · *TM PI Consultant*
   Ran the TM stream of a Fit-to-Standard Process Innovation phase: demonstrated SAP Best Practice TM scenarios and identified fits and gaps against standard processes.
-- **BSG TM Business Support** (2025.02 – 2025.11)
+- **BSG TM Business Support** (2025.02 – 2025.10)
   Fit/Gap & TO-BE design, LE-TM and EWM-TM (TU-based) integration and enhancements, Transportation Cockpit configuration, common components for arrival/departure event tracking, BOPF enhancement guidelines and developer mentoring.
 - **LG Energy Solution Logistics Platform** (2024.06 – 2025.02)
   Customs process automation via an export module: export declaration & approval logic and automatic generation of shipping documents.
@@ -77,8 +82,10 @@ gantt
     Glovis Transformation (TM)         :2023-06, 2024-01
     section KPMG
     LGES Logistics Platform            :2024-06, 2025-02
-    BSG TM Business Support            :2025-02, 2025-11
+    BSG TM Business Support            :2025-02, 2025-10
     KT Next ERP PI (TM)                :2025-10, 2025-11
+    Glovis TM Data Migration           :2025-11, 2026-06
+    LGE SingleX & Global Roll-In       :2026-06, 2026-12
 ```
 
 ## ✍️ What you'll find here
