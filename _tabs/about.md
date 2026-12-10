@@ -37,7 +37,7 @@ I build and extend SAP Transportation Management (TM) on S/4HANA, from Fit-to-St
 
 ## 📌 Selected projects
 
-### KPMG · IT Consultant (2025.05 – present)
+### KPMG · TM & Logistics Consultant (2025.05 – present)
 
 - **LG Electronics Logistics SingleX Platform Implementation & Global Roll-In** (2026.06 – present) · *SAP TM Consultant, Export Customs Design*
   Designed the customs clearance scope of the export module (declaration request, cancellation and clearance result interfaces with the external customs system), set up decentralized ERP–standalone TM integration in SOAMANAGER, and built the sales order to freight unit interface.
@@ -50,7 +50,7 @@ I build and extend SAP Transportation Management (TM) on S/4HANA, from Fit-to-St
 - **LG Energy Solution Logistics Platform** (2024.06 – 2025.02)
   Customs process automation via an export module: export declaration & approval logic and automatic generation of shipping documents.
 
-### Mobyus & Valuechain · SAP TM Developer (2020.01 – 2024.02)
+### Mobyus & Valuechain · SAP ABAPer (TM/SD) (2020.01 – 2024.02)
 
 - **Hyundai Glovis Transformation (SAP TM)** (2023.06 – 2024.01)
   Billing confirmation automation, actual-cost payment logic, custom FPM UIBBs, Excel-based charge upload for FWO/FO/FB, RFCs for transport insurance and customs status, air documents (HAWB, cargo manifest).

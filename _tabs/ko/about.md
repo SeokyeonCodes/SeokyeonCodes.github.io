@@ -37,7 +37,7 @@ S/4HANA 기반 SAP Transportation Management(TM)를 구축하고 확장합니다
 
 ## 📌 주요 프로젝트
 
-### KPMG · IT 컨설턴트 (2025.05 – 현재)
+### KPMG · TM & Logistics Consultant (2025.05 – 현재)
 
 - **LG전자 물류 SingleX 플랫폼 구축 및 해외 Roll-In** (2026.06 – 현재) · *SAP TM 컨설턴트, 수출 통관 설계*
   수출 모듈의 통관 영역 설계(외부 통관 시스템과의 통관 요청·취소·통관 결과 수신 I/F), SOAMANAGER 기반 ERP–Standalone TM Decentralized Integration 설정, ERP 판매오더 → TM Freight Unit 생성 인터페이스 구현.
@@ -50,7 +50,7 @@ S/4HANA 기반 SAP Transportation Management(TM)를 구축하고 확장합니다
 - **LG에너지솔루션 물류 플랫폼** (2024.06 – 2025.02)
   수출 모듈 기반 통관 프로세스 자동화: 수출신고·승인 로직, 선적 서류 자동 생성.
 
-### Mobyus & Valuechain · SAP TM 개발자 (2020.01 – 2024.02)
+### Mobyus & Valuechain · SAP ABAPer (TM/SD) (2020.01 – 2024.02)
 
 - **현대글로비스 Transformation (SAP TM)** (2023.06 – 2024.01)
   청구 확정 자동화, 실비 반영 지급 로직, 커스텀 FPM UIBB, 엑셀 기반 FWO/FO/FB 운임 업로드, 운송보험·통관 상태 RFC, 항공 서류(HAWB, Cargo Manifest).
