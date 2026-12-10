@@ -8,6 +8,12 @@ theme: jekyll-theme-chirpy
 # otherwise, the layout language will use the default value of 'en'.
 lang: en
 
+# Multilingual (jekyll-polyglot) › https://github.com/untra/polyglot
+languages: ["en", "ko"]
+default_lang: "en"
+exclude_from_localization: ["assets", "sw.js", "app.js", "robots.txt", "feed.xml", "sitemap.xml", "redirects.json"]
+parallel_localization: false
+
 # Change to your timezone › https://zones.arilyn.cc
 timezone: Asia/Seoul
 
