@@ -8,7 +8,7 @@ lang: ko
 
 ## 안녕하세요, 홍석연입니다 👋
 
-**SAP TM 컨설턴트 & ABAP 개발자** · IT 컨설턴트
+**SAP TM 컨설턴트 & ABAP 개발자** · TM & Logistics Consultant
 
 S/4HANA 기반 SAP Transportation Management(TM)를 구축하고 확장합니다. Fit-to-Standard 워크숍부터 BOPF/FPM 개선, 시스템 연계까지 다룹니다. 이 블로그 **SAP TM Archive**는 프로젝트에서 배운 것을 TM 실무자들이 따라 할 수 있도록 Step-by-Step으로 정리하는 곳입니다.
 
