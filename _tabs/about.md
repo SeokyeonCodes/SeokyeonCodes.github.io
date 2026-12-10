@@ -7,12 +7,12 @@ mermaid: true
 
 ## Hi, I'm Seokyeon Hong 👋
 
-**SAP TM Consultant & ABAP Developer** · IT Consultant at KPMG · Gyeonggi-do, Korea
+**SAP TM Consultant & ABAP Developer** · IT Consultant
 
 I build and extend SAP Transportation Management (TM) on S/4HANA, from Fit-to-Standard workshops to BOPF/FPM enhancements and integration. This blog, **SAP TM Archive**, is where I write down what I learn on projects, step by step, for fellow TM practitioners.
 
 > **TL;DR**
-> - 6+ years in SAP TM (plus SAP SD), on both functional and development sides
+> - 7+ years in SAP TM (plus SAP SD), on both functional and development sides
 > - Fit-to-Standard / Fit-Gap, LE-TM and EWM-TM integration, charge & settlement, forms and interfaces
 > - Deep hands-on with TM development tools: BOPF, FPM, POWL, CDS, AMDP, Adobe Forms
 > - Enjoy teaching TM development to newcomers and setting team guidelines
@@ -57,11 +57,18 @@ I build and extend SAP Transportation Management (TM) on S/4HANA, from Fit-to-St
 - **Hyundai Glovis Forwarding Integration (SAP TM)** (2020.01 – 2021.06)
   Interfaces, mass data programs, BP maintenance via BAPI, Adobe Forms (HBL, HAWB, shipping request, invoices, manifests), and onboarding new developers on BOPF/POWL/FPM.
 
+### Training · Where it started (2019)
+
+- **SAP Innovative Growth Youth Talent Program, 2nd cohort** (2019.06 – 2019.11)
+  Government-funded intensive SAP training program (SAP 혁신성장 청년인재 집중양성사업). Covered SAP MM, SAP SD, ABAP in the cloud, SAP Fiori and SAPUI5.
+
 ```mermaid
 gantt
     title Project timeline
     dateFormat YYYY-MM
     axisFormat %Y
+    section Training
+    SAP Youth Talent Program (2nd)     :2019-06, 2019-11
     section Mobyus & Valuechain
     Glovis Forwarding Integration (TM) :2020-01, 2021-06
     Glovis Management (TM)             :2021-07, 2021-12
