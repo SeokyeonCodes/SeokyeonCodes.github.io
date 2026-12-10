@@ -3,6 +3,7 @@
 icon: fas fa-info-circle
 order: 4
 mermaid: true
+lang: en
 ---
 
 ## Hi, I'm Seokyeon Hong 👋
