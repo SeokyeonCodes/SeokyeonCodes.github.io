@@ -8,7 +8,7 @@ lang: en
 
 ## Hi, I'm Seokyeon Hong 👋
 
-**SAP TM Consultant & ABAP Developer** · IT Consultant
+**SAP TM Consultant & ABAP Developer** · TM & Logistics Consultant
 
 I build and extend SAP Transportation Management (TM) on S/4HANA, from Fit-to-Standard workshops to BOPF/FPM enhancements and integration. This blog, **SAP TM Archive**, is where I write down what I learn on projects, step by step, for fellow TM practitioners.
 
